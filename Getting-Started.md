@@ -1,6 +1,6 @@
 # Getting started
 
-Duskdelvers is an unreleased development project. The declared version is `0.1.0-alpha`; no public Duskdelvers CurseForge release is available. Any build from GitHub is an experimental development build, not a supported release. Use a disposable test world and keep backups.
+Duskdelvers is an unreleased development project. The declared version is 0.1.0-alpha; there is no public Duskdelvers CurseForge release. The 0.2 expedition code is present in source, but the build for its implementation commit failed and it has not been validated in-game. Use a disposable test world and keep backups.
 
 ## Requirements
 
@@ -15,16 +15,16 @@ Clone the repository and run from its root:
 
     gradle build --no-daemon
 
-The compiled JAR is written under `build/libs`. The repository currently does not include a Gradle wrapper.
+The compiled JAR is written under build/libs. The repository does not include a Gradle wrapper.
 
 ## Development artifacts
 
-If the [Actions page](https://github.com/Mikaaah/Duskdelvers/actions) shows a successful run for the exact commit you want to test, you can download its artifact and install the mod JAR into a separate Minecraft 1.21.1 / NeoForge 21.1.x test instance. Do not use a source JAR as a mod. No successful build or in-game validation is implied by this guide; confirm the run result yourself before installing anything.
+Check the [Actions page](https://github.com/Mikaaah/Duskdelvers/actions) for a successful run on the exact commit before downloading its artifact. The 0.2 implementation commit's [build failed](https://github.com/Mikaaah/Duskdelvers/actions/runs/39238546032). Do not install that build; source code and GitHub artifacts are not releases. No in-game validation is implied by a green compile.
 
-The command interface has `/duskdelvers status`, `/duskdelvers enter` and `/duskdelvers exit`. The repository also contains early compass and expedition-planning code that is not yet documented as playable functionality.
+If a future successful artifact is available, use a separate Minecraft 1.21.1 / NeoForge 21.1.x test instance. Do not use a source JAR as a mod.
 
-## Current scope
+## Current source scope
 
-The documented foundation is the Chaos Caverns dimension, three vanilla cave-biome regions, command-based travel and a one-time starter outpost with sample vault. Early source additions include a Delver's Compass, five-tier selection, persistent expedition IDs, route-layout planning and server settings. These additions have not been verified as a complete in-game expedition flow. Room construction, encounters, progression and rewards need implementation and testing.
+The foundation includes the Chaos Caverns dimension, three vanilla cave-biome regions, command travel and a one-time starter outpost with sample vault. The newer source adds run IDs, route planning and room construction, tiers 1-5, room encounters, a final guardian, rewards, a Delver's Compass, server configuration and /duskdelvers start <1-5>. These systems are implemented in source but not validated as a playable loop.
 
 See [Current Status](Status), [Commands](Commands), [Chaos Caverns](Chaos-Caverns), [Compatibility](Compatibility) and [Roadmap](Roadmap).
