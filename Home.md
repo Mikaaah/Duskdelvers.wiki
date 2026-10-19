@@ -6,7 +6,7 @@
 
 Duskdelvers is an exploration-focused Minecraft mod for **NeoForge 1.21.1**, developed for [Towns & Kingdoms 3](https://www.curseforge.com/minecraft/modpacks/towns-kingdoms-3). Explore the **Chaos Caverns** and take on generated expeditions.
 
-> **Status:** Version 0.2.0 is available as a playable test build through successful [GitHub Actions](https://github.com/Mikaaah/Duskdelvers/actions/workflows/build.yml). It is not a finished content release, and in-game client, dedicated-server and multiplayer validation is not confirmed. Expedition regions persist in world saves, so use a new disposable test world.
+> **Status:** Version 0.2.0 is available as a playable test build through successful [build](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239457223) and [headless server smoke test](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239457137) runs. It is not a finished content release; expedition gameplay, client behavior and multiplayer validation are not confirmed. Expedition regions persist in world saves, so use a new disposable test world.
 
 ## Wiki guide
 
