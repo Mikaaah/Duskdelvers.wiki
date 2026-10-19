@@ -1,39 +1,32 @@
 # Development roadmap
 
-This roadmap describes intended milestones, not release dates. Items remain planned until implemented and validated. Check the repository's current [development roadmap](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md) for the source checklist.
+This roadmap describes development milestones, not release dates. The declared mod version remains 0.1.0-alpha; no public Duskdelvers release is available. See the [current status](Status) and [source checklist](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md).
 
-## 0.1.0-alpha — Foundations
+## Foundation — 0.1.0-alpha
 
-The initial foundation includes the NeoForge project, Chaos Caverns dimension data, three vanilla cave-biome regions, server-side travel and status commands, and a one-time arrival outpost with a sample vault.
+The source includes the NeoForge project, Chaos Caverns dimension data, three vanilla cave-biome regions, server-side travel and status commands, and a one-time arrival outpost with a sample vault. End-to-end in-game validation remains outstanding.
 
-Remaining validation includes an end-to-end in-game run with a Minecraft runtime.
+## Expedition implementation — 0.2 development
 
-## 0.2.x — Procedural dungeons
+The current source includes early implementation for persistent expedition IDs and route planning, room construction, five selectable tiers, room-scoped encounters, a final guardian and completion rewards, plus the Delver's Compass and server configuration.
 
-Planned work:
+This work is present in source but **not validated or released**. The [GitHub Actions build for the 0.2 implementation commit failed](https://github.com/Mikaaah/Duskdelvers/actions/runs/39238546032). The next gate is to fix the build and validate the complete loop in-game before changing version or release status.
 
-- Datapack-defined rooms and connected jigsaw structures.
-- Configurable treasure pools and room objectives.
-- Cave hazards, dimension polish, and a travel item.
+## Validation gates
 
-## 0.3.x — Progressive combat
+- Pass a Gradle build on the current source.
+- Load on Minecraft 1.21.1 / NeoForge 21.1.x.
+- Verify expedition layout, room bounds, allocation and repeatability across restarts.
+- Test room activation, encounter caps, guardian completion and reward behavior.
+- Test exit and origin restoration, death, reconnect, dedicated server and multiplayer behavior.
+- Review performance and save cleanup/reset safety.
 
-Planned work:
+## Optional integrations
 
-- Five selectable difficulty tiers and an encounter director.
-- Room budgets, elite variants, population limits, and minibosses.
-- Dungeon victory and failure events.
-
-## 0.4.x — Towns & Kingdoms integrations
-
-Planned integrations include Loot Unidentified, Apotheosis, Epic Fight, Iron's Spells, Alex's Caves, and Cataclysm.
-
-## 0.5.x — Expeditions
-
-Planned work includes Create and Ars Nouveau puzzles, FTB Teams / Quests and Puffish Skills hooks, and safe instanced or region-reset expeditions.
+Optional integrations remain separate and must not become required dependencies. Planned projects include TNK Unidentified Loot, Apotheosis, Epic Fight, Iron's Spells, Alex's Caves, Cataclysm, Twilight Forest, Aether, Create, Ars Nouveau, FTB Teams / Quests and Puffish Skills. A planned integration is not a claim of current support.
 
 ## Release checks
 
-Before a release, the project roadmap calls for a green Gradle build, dedicated-server startup and dimension resolution, reliable enter/exit across restart and death scenarios, safe optional-mod absence, and reproducible dungeon and loot tests without duplication.
+Before a release, require a green Gradle build for the exact commit, dedicated-server startup and dimension resolution, verified entry/exit and expedition behavior across restart/death scenarios, checks for missing optional mods, and reproducible dungeon and loot tests without duplication.
 
 See [Getting Started](Getting-Started), [Compatibility](Compatibility), and [Chaos Caverns](Chaos-Caverns).
