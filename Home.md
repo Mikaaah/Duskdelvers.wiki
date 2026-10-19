@@ -6,7 +6,7 @@
 
 Duskdelvers is an exploration mod for **Minecraft 1.21.1 / NeoForge**, in development for the [Towns & Kingdoms 3 modpack](https://www.curseforge.com/minecraft/modpacks/towns-kingdoms-3). Its setting is the **Chaos Caverns**, intended as the foundation for repeatable expeditions.
 
-> **Status:** In development. The declared version is 0.1.0-alpha, with no public Duskdelvers release. The 0.2 source now contains expedition layout and room construction, tiered encounters, a final guardian and rewards. The build for the implementation commit failed; these systems have not been validated in-game.
+> **Status:** In development. The declared version is 0.1.0-alpha, with no public Duskdelvers release. The source includes early 0.2 expedition systems: room construction, five tiers, encounters, a final guardian, rewards, the Delver's Compass and server configuration. The initial implementation build failed; a follow-up code fix passed [GitHub Actions](https://github.com/Mikaaah/Duskdelvers/actions/runs/39238975583). Later documentation-only builds are still running. No in-game validation has been confirmed.
 
 ## Wiki guide
 
@@ -26,6 +26,6 @@ Duskdelvers is an exploration mod for **Minecraft 1.21.1 / NeoForge**, in develo
 
 ## Development notes
 
-The repository also contains the Delver's Compass, five-tier selection, saved expedition IDs, server configuration and the command /duskdelvers start <1-5>. Treat all expedition code as unvalidated until the build passes and the full flow is tested in-game. The declared version remains 0.1.0-alpha.
+Current source includes persistent expedition IDs, route planning, room construction, five-tier selection, room encounters, a final guardian and completion rewards, the Delver's Compass, server configuration and /duskdelvers start <1-5>. These features have passed a build after a follow-up fix but remain unvalidated in-game. The declared version remains 0.1.0-alpha.
 
 See [architecture](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ARCHITECTURE.md), [roadmap](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md), [compatibility plan](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/COMPATIBILITY.md) and [current status](Status).
