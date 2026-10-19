@@ -4,9 +4,9 @@
 
 > **Beneath the kingdoms, darkness holds its own.**
 
-Duskdelvers is an exploration mod for **Minecraft 1.21.1 / NeoForge**, in development for the [Towns & Kingdoms 3 modpack](https://www.curseforge.com/minecraft/modpacks/towns-kingdoms-3). It is set in the **Chaos Caverns**, a cave dimension planned as the foundation for repeatable expeditions.
+Duskdelvers is an exploration mod for **Minecraft 1.21.1 / NeoForge**, in development for the [Towns & Kingdoms 3 modpack](https://www.curseforge.com/minecraft/modpacks/towns-kingdoms-3). Its setting is the **Chaos Caverns**, intended as the foundation for repeatable expeditions.
 
-> **Status:** In development. The declared version is 0.1.0-alpha; no public Duskdelvers release is available. Early expedition scaffolding is in the source, but it has not been confirmed as a complete, playable dungeon system.
+> **Status:** In development. The declared version is 0.1.0-alpha, with no public Duskdelvers release. The 0.2 source now contains expedition layout and room construction, tiered encounters, a final guardian and rewards. The build for the implementation commit failed; these systems have not been validated in-game.
 
 ## Wiki guide
 
@@ -22,10 +22,10 @@ Duskdelvers is an exploration mod for **Minecraft 1.21.1 / NeoForge**, in develo
 
 - [GitHub repository](https://github.com/Mikaaah/Duskdelvers) · [README](https://github.com/Mikaaah/Duskdelvers#readme) · [Issues](https://github.com/Mikaaah/Duskdelvers/issues)
 - [Towns & Kingdoms 3 on CurseForge](https://www.curseforge.com/minecraft/modpacks/towns-kingdoms-3)
-- Planned optional integrations: [TNK Unidentified Loot](https://www.curseforge.com/minecraft/mc-mods/unidentified-loot-a-towns-kingdoms-mod) and [Resonant Arcana](https://www.curseforge.com/minecraft/mc-mods/resonant-arcana) — both CurseForge pages are pending approval. These are separate projects, not available Duskdelvers integrations.
+- Planned optional integrations: [TNK Unidentified Loot](https://www.curseforge.com/minecraft/mc-mods/unidentified-loot-a-towns-kingdoms-mod) and [Resonant Arcana](https://www.curseforge.com/minecraft/mc-mods/resonant-arcana) — both CurseForge pages are pending approval. These are separate projects, not current Duskdelvers integrations.
 
 ## Development notes
 
-The repository contains the Chaos Caverns dimension and a one-time starter outpost/vault, plus early 0.2 code for a Delver's Compass, tier selection, persistent expedition ID allocation, route-layout planning and server configuration. The declared mod version remains 0.1.0-alpha. Treat these systems as unvalidated development work: planned room layouts do not by themselves mean generated rooms, encounters, progression or rewards are working in game.
+The repository also contains the Delver's Compass, five-tier selection, saved expedition IDs, server configuration and the command /duskdelvers start <1-5>. Treat all expedition code as unvalidated until the build passes and the full flow is tested in-game. The declared version remains 0.1.0-alpha.
 
-See [architecture](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ARCHITECTURE.md), [roadmap](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md) and [compatibility plan](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/COMPATIBILITY.md) for implementation scope. Use the [issue tracker](https://github.com/Mikaaah/Duskdelvers/issues) for reproducible bug reports and suggestions.
+See [architecture](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ARCHITECTURE.md), [roadmap](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md), [compatibility plan](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/COMPATIBILITY.md) and [current status](Status).
