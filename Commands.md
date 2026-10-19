@@ -1,25 +1,27 @@
 # Commands
 
-The current build exposes three commands under /duskdelvers. They are temporary testing controls, not the planned portal or expedition flow.
+The current command interface is a temporary development/testing path. It exposes three player-only commands; it does not create a generated expedition instance.
 
-## /duskdelvers enter
+## `/duskdelvers enter`
 
-Teleports the issuing player into the Chaos Caverns at the starter outpost. Before travel, Duskdelvers stores the player's current dimension, position, and view direction. The outpost is generated once if it is not already present in that world.
+Teleports the issuing player into the Chaos Caverns at the starter outpost. The command saves the player's dimension, position and view direction, then creates the starter outpost if needed. It fails if the player is already in the caverns or if the dimension cannot be loaded.
 
-The command fails if the player is already inside the caverns or if the dimension is unavailable. If the dimension fails to load, inspect server logs for datapack or world-generation errors.
+## `/duskdelvers exit`
 
-## /duskdelvers exit
+Returns the player to the saved origin and restores position and view direction. If that dimension is unavailable or the saved data is invalid, it falls back to the Overworld spawn.
 
-Returns the player to the saved origin and restores their position and view direction. If the saved dimension is unavailable or the return data is invalid, the command falls back to the Overworld spawn. Return data is cleared after travel.
+## `/duskdelvers status`
 
-## /duskdelvers status
+Prints the declared version and a short summary of the foundation state. It may not reflect every experimental source change.
 
-Prints the mod version and a brief summary of the foundation features and planned systems.
+## Delver's Compass
+
+The source now includes an early compass item intended to start a run, return from the caverns, and cycle tiers while sneaking outside. This behavior is unvalidated development work; the command travel path above is the documented foundation interface. Do not rely on the compass for a production world.
 
 ## Notes
 
-- These commands are for players; they do not accept a target-player argument.
-- Use a test world and keep a backup when trying development builds.
-- If a command is unavailable, confirm Duskdelvers loaded and check the server log for errors.
+- Commands do not accept a target-player argument.
+- Test in a disposable world and back up saves before trying development builds.
+- If a command is unavailable, confirm Duskdelvers loaded and inspect the server log.
 
-See [Getting Started](Getting-Started) and [Chaos Caverns](Chaos-Caverns).
+See [Getting Started](Getting-Started), [Current Status](Status) and [Chaos Caverns](Chaos-Caverns).
