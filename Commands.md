@@ -1,31 +1,31 @@
 # Commands
 
-The source now defines a command-based foundation travel path and an early expedition start command. The build for the expedition implementation commit failed, so verify a successful build before trying these in a test instance. These commands have not been verified in-game.
-
-## /duskdelvers enter
-
-Teleports the issuing player to the Chaos Caverns starter outpost. The code saves the player's dimension, position and view direction and creates the outpost if needed.
+Duskdelvers 0.2.0 adds command-based expedition controls and the Delver's Compass. The latest GitHub Actions build passed. In-game behavior has not been independently validated; use a new disposable test world because generated regions persist after leaving.
 
 ## /duskdelvers start <1-5>
 
-Starts an expedition with a selected tier from 1 to 5. Source code allocates a run ID, plans and builds rooms, and begins room encounters. This flow is unvalidated and should not be used in a valuable world.
+Creates an expedition at the selected tier. The source allocates a run ID, builds a seeded route of 5–9 rooms and starts tier-scaled encounters.
 
-## /duskdelvers exit
+## /duskdelvers enter
 
-Returns the player to saved origin data when available, falling back to the Overworld spawn if the stored dimension is unavailable.
+Opens the older fixed Chaos Caverns starter outpost from the 0.1 foundation.
 
 ## /duskdelvers status
 
-Reports the active expedition state when run data exists; otherwise it points to the start command. The declared mod version is still 0.1.0-alpha.
+Shows active run and encounter-pool information.
+
+## /duskdelvers exit
+
+Returns the player to the saved origin.
 
 ## Delver's Compass
 
-The source intends the compass to start or exit a run with a right-click and cycle tiers with a sneaking right-click outside the caverns. This behavior is not confirmed in-game.
+The craftable compass starts a run with a right-click, returns the player from a run, and cycles tiers I–V with a sneaking right-click outside the caverns. Validate these flows in a disposable world.
 
 ## Notes
 
-- Commands are player-only; they do not take a target-player argument.
-- Use a disposable test world and keep backups.
-- Check the [current status](Status) and the [latest Actions results](https://github.com/Mikaaah/Duskdelvers/actions) before testing.
+- Commands are player-only and require the necessary cheats or operator permission.
+- A successful build is not gameplay verification.
+- Check the [current status](Status) and [latest Actions results](https://github.com/Mikaaah/Duskdelvers/actions) before testing.
 
 See [Getting Started](Getting-Started), [Chaos Caverns](Chaos-Caverns) and the [Roadmap](Roadmap).
