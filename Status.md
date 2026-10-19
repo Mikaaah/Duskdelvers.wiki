@@ -12,7 +12,7 @@
 
 Version 0.2.0 adds connected, seeded 5–9 room expedition layouts; persistent run IDs and reserved dungeon regions; five difficulty tiers; tiered encounters, elites and a final guardian; treasure caches and XP rewards; the craftable Delver's Compass; datapack-driven encounter profiles; commands and server configuration.
 
-The project README describes 0.2.0 as a playable test build, not a finished content release. The [latest build workflow](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239457223) and [headless server smoke test](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239457137) passed. The smoke test confirms startup only; full expedition gameplay, client behavior and multiplayer have not been verified. Artifacts are available from [GitHub Actions](https://github.com/Mikaaah/Duskdelvers/actions/workflows/build.yml). Generated expedition regions persist after leaving, so test only in a new disposable world.
+The project README describes 0.2.0 as a playable test build, not a finished content release. The [latest build workflow](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239787365) and [headless server smoke test](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239457137) passed. The smoke test confirms startup only; full expedition gameplay, client behavior and multiplayer have not been verified. Artifacts are available from [GitHub Actions](https://github.com/Mikaaah/Duskdelvers/actions/workflows/build.yml). Generated expedition regions persist after leaving, so test only in a new disposable world.
 
 ## Known limitations
 
