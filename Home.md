@@ -1,42 +1,31 @@
 ![Duskdelvers Expeditions banner](https://raw.githubusercontent.com/Mikaaah/Duskdelvers/main/assets/branding/banner.png)
 
-# Duskdelvers Expeditions
+# Duskdelvers - Expeditions
 
 > **Beneath the kingdoms, darkness holds its own.**
 
-Duskdelvers is an exploration-focused Minecraft mod for **Minecraft 1.21.1 / NeoForge**, designed for the Towns & Kingdoms 3 world. Its setting is the **Chaos Caverns**: a cave dimension intended to grow into repeatable expeditions, handcrafted and procedural dungeons, encounters, and rewards.
+Duskdelvers is an exploration mod for **Minecraft 1.21.1 / NeoForge**, in development for the [Towns & Kingdoms 3 modpack](https://www.curseforge.com/minecraft/modpacks/towns-kingdoms-3). It is set in the **Chaos Caverns**, a cave dimension planned as the foundation for repeatable expeditions.
 
-> **Development status:** foundation build in progress. The current branch contains the cave dimension, command-based travel, a one-time arrival outpost, and a sample treasure vault. This is not a finished or released mod.
+> **Status:** in development. The declared version is still [0m[0m`0.1.0-alpha`; no public Duskdelvers release is available. Early expedition scaffolding is in the source, but it has not been confirmed as a complete, playable dungeon system.
 
-## Start here
+## Wiki guide
 
-- [Getting started](Getting-Started) — requirements and the current development build workflow
-- [Commands](Commands) — enter, exit, and inspect the dimension
-- [Chaos Caverns](Chaos-Caverns) — current world and travel behavior
-- [Compatibility](Compatibility) — planned optional integrations and their status
-- [Roadmap](Roadmap) — milestones and release checks
-- [Troubleshooting](Troubleshooting) — common setup and testing questions
-
-## What works now
-
-- A dedicated **Chaos Caverns** dimension with vanilla dripstone, lush, and deep-dark cave regions.
-- /duskdelvers enter, /duskdelvers exit, and /duskdelvers status for development testing.
-- A one-time arrival outpost, corridor, and sample vault per world.
-- Return travel that restores the saved origin when it is available.
-
-The current outpost is a test fixture. Procedural dungeon generation, bosses, difficulty tiers, portals, party expeditions, and instance resets remain planned work. See the [architecture notes](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ARCHITECTURE.md) and [development roadmap](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md) for exact scope.
-
-## Design direction
-
-Duskdelvers is intended to work without optional content mods. Future compatibility adapters are planned for selected combat, magic, loot, exploration, and quest mods; none of those integrations are implemented in the foundation build. See the [compatibility plan](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/COMPATIBILITY.md).
-
-## Contributing and support
-
-This project is in early development. Please use the [GitHub issue tracker](https://github.com/Mikaaah/Duskdelvers/issues) for reproducible bugs and suggestions, and check the repository [README](https://github.com/Mikaaah/Duskdelvers#readme) for the build instructions. Do not treat planned features as available until they are implemented and tested.
+- [Current status](Status)
+- [Getting started](Getting-Started)
+- [Commands](Commands)
+- [Chaos Caverns](Chaos-Caverns)
+- [Compatibility](Compatibility)
+- [Roadmap](Roadmap)
+- [Troubleshooting](Troubleshooting)
 
 ## Project links
 
-- [GitHub repository](https://github.com/Mikaaah/Duskdelvers)
-- [Project README](https://github.com/Mikaaah/Duskdelvers#readme)
-- [Roadmap](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md)
-- [Report a bug](https://github.com/Mikaaah/Duskdelvers/issues/new/choose)
+- [GitHub repository](https://github.com/Mikaaah/Duskdelvers) · [README](https://github.com/Mikaaah/Duskdelvers#readme) · [Issues](https://github.com/Mikaaah/Duskdelvers/issues)
+- [Towns & Kingdoms 3 on CurseForge](https://www.curseforge.com/minecraft/modpacks/towns-kingdoms-3)
+- Planned optional integrations: [TNK Unidentified Loot](https://www.curseforge.com/minecraft/mc-mods/unidentified-loot-a-towns-kingdoms-mod) and [Resonant Arcana](https://www.curseforge.com/minecraft/mc-mods/resonant-arcana) — both CurseForge pages are pending approval. These are separate projects, not available Duskdelvers integrations.
+
+## Development notes
+
+The repository contains the Chaos Caverns dimension and a one-time starter outpost/vault, plus early 0.2 code for a Delver's Compass, tier selection, persistent expedition ID allocation, route-layout planning and server configuration. The mod version remains 0.1.0-alpha. Treat these systems as unvalidated development work: planned room layouts do not by themselves mean generated rooms, encounters, progression or rewards are working in game.
+
+See [architecture](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ARCHITECTURE.md), [roadmap](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md) and [compatibility plan](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/COMPATIBILITY.md) for implementation scope. Use the [issue tracker](https://github.com/Mikaaah/Duskdelvers/issues) for reproducible bug reports and suggestions.
