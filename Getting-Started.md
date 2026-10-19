@@ -1,30 +1,44 @@
 # Getting started
 
-Duskdelvers is an unreleased development project. The declared version is 0.1.0-alpha; there is no public Duskdelvers CurseForge release. The 0.2 expedition code is present in source, but the build for its implementation commit failed and it has not been validated in-game. Use a disposable test world and keep backups.
+Duskdelvers 0.2.0 is a playable test build, not a finished content release. The latest GitHub Actions build passed; no CurseForge release is available. In-game client, dedicated-server and multiplayer validation has not been confirmed. Expedition regions remain in world saves after leaving, so test only in a new disposable world.
 
 ## Requirements
 
 - Minecraft 1.21.1
-- NeoForge 21.1.x
+- NeoForge 21.1.262 or later within the 21.1.x line
 - Java 21
-- Gradle 9.2.1 or a compatible installed Gradle when building from source
+
+## Install a test artifact
+
+1. Open the [GitHub Actions workflow](https://github.com/Mikaaah/Duskdelvers/actions/workflows/build.yml).
+2. Select the latest successful run and download its artifact.
+3. Extract the artifact and place the mod JAR in the test instance's mods folder.
+4. Use a new disposable world. Generated expedition areas persist in the save.
+
+The repository does not publish a CurseForge release yet. A successful compile checks the build, not gameplay or server behavior.
 
 ## Build from source
 
-Clone the repository and run from its root:
+Use Gradle 9.2.1 with Java 21 and run from the repository root:
 
-    gradle build --no-daemon
+    gradle clean build --no-daemon
 
 The compiled JAR is written under build/libs. The repository does not include a Gradle wrapper.
 
-## Development artifacts
+## Start an expedition
 
-Check the [Actions page](https://github.com/Mikaaah/Duskdelvers/actions) for a successful run on the exact commit before downloading its artifact. The 0.2 implementation commit's [build failed](https://github.com/Mikaaah/Duskdelvers/actions/runs/39238546032). Do not install that build; source code and GitHub artifacts are not releases. No in-game validation is implied by a green compile.
+1. Install Duskdelvers in a Minecraft 1.21.1 / NeoForge test instance.
+2. Craft the Delver's Compass from iron ingots, a vanilla compass and an amethyst shard, or use /give @s duskdelvers:delvers_compass.
+3. Outside the Chaos Caverns, sneak-right-click the compass to cycle through tiers I–V.
+4. Right-click to start a run. Clear the encounters, defeat the final guardian, then use the compass to return.
 
-If a future successful artifact is available, use a separate Minecraft 1.21.1 / NeoForge 21.1.x test instance. Do not use a source JAR as a mod.
+## Commands
 
-## Current source scope
+- /duskdelvers start 1 through /duskdelvers start 5 — create an expedition at the selected tier.
+- /duskdelvers enter — visit the older fixed starter outpost.
+- /duskdelvers status — show current run and encounter-pool information.
+- /duskdelvers exit — return to the saved origin.
 
-The foundation includes the Chaos Caverns dimension, three vanilla cave-biome regions, command travel and a one-time starter outpost with sample vault. The newer source adds run IDs, route planning and room construction, tiers 1-5, room encounters, a final guardian, rewards, a Delver's Compass, server configuration and /duskdelvers start <1-5>. These systems are implemented in source but not validated as a playable loop.
+Commands require the necessary cheats or operator permission on the world/server.
 
 See [Current Status](Status), [Commands](Commands), [Chaos Caverns](Chaos-Caverns), [Compatibility](Compatibility) and [Roadmap](Roadmap).
