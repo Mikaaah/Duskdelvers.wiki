@@ -1,6 +1,7 @@
-## Duskdelvers Expeditions
+## Duskdelvers - Expeditions
 
 - [Wiki Home](Home)
+- [Current Status](Status)
 - [Getting Started](Getting-Started)
 - [Chaos Caverns](Chaos-Caverns)
 - [Commands](Commands)
