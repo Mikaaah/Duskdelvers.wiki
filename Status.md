@@ -5,7 +5,7 @@
 **Loader:** NeoForge 21.1.x  
 **Declared mod version:** 0.1.0-alpha  
 **Release status:** no public Duskdelvers release  
-**Build status:** latest Actions run failed  
+**Build status:** the latest completed code build passed after a follow-up fix; newer documentation commits are still running in Actions  
 **In-game validation:** not confirmed
 
 ## Foundation
@@ -16,13 +16,13 @@
 
 ## Current source: expedition implementation
 
-The latest source includes the 0.2 expedition implementation work: persistent run IDs, route planning and room construction; five tiers; room-scoped encounters, a final guardian and completion rewards; the Delver's Compass; server settings; and the /duskdelvers start <1-5> command.
+The source includes early 0.2 expedition work: persistent run IDs, route planning and room construction; five tiers; room-scoped encounters, a final guardian and completion rewards; the Delver's Compass; server settings; and the /duskdelvers start <1-5> command.
 
-This describes code present in the repository, not a tested release. The latest Actions run for the current source commit [failed](https://github.com/Mikaaah/Duskdelvers/actions/runs/39238546032), and end-to-end play, world generation, dedicated-server behavior and multiplayer have not been verified. The declared version remains 0.1.0-alpha.
+The first build of this implementation failed. A follow-up code fix has a successful [GitHub Actions build](https://github.com/Mikaaah/Duskdelvers/actions/runs/39238975583). Documentation-only commits were pushed afterward and their Actions runs are still in progress. A green compile is not an in-game test: expedition play, world generation, dedicated-server behavior and multiplayer have not been verified. The declared version remains 0.1.0-alpha, and there is no public Duskdelvers release.
 
 ## Next validation gates
 
-- Fix the current build failure and confirm a green build for the exact commit.
+- Confirm a green build for the latest source commit.
 - Test the full expedition loop, room placement, encounter caps, guardian completion and reward behavior in-game.
 - Validate origin return, death, reconnect, dedicated server and multiplayer behavior.
 - Review performance, save cleanup and reset safety.
