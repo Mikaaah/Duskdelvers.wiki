@@ -1,32 +1,46 @@
-# Development roadmap
+# Duskdelvers roadmap
 
-This roadmap describes development milestones, not release dates. The declared mod version remains 0.1.0-alpha; no public Duskdelvers release is available. See the [current status](Status) and [source checklist](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md).
+This roadmap tracks development milestones, not release dates. Duskdelvers 0.2.0 is a playable test build, not a finished content release. See the [current status](Status) and [source roadmap](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ROADMAP.md).
 
-## Foundation — 0.1.0-alpha
+## 0.1.0-alpha — Foundation
 
-The source includes the NeoForge project, Chaos Caverns dimension data, three vanilla cave-biome regions, server-side travel and status commands, and a one-time arrival outpost with a sample vault. End-to-end in-game validation remains outstanding.
+Completed foundation: NeoForge 1.21.1 / Java 21 project, Chaos Caverns dimension data, vanilla cave-biome regions, travel commands, fixed starter outpost and sample vault. The 0.1 outpost remains available through /duskdelvers enter.
 
-## Expedition implementation — 0.2 development
+## 0.2.0 — Expeditions feature test
 
-The current source includes early implementation for persistent expedition IDs and route planning, room construction, five selectable tiers, room-scoped encounters, a final guardian and completion rewards, plus the Delver's Compass and server configuration.
+Implemented in the current source and built successfully by GitHub Actions:
 
-This work is present in source but **not validated or released**. The [GitHub Actions build for the 0.2 implementation commit failed](https://github.com/Mikaaah/Duskdelvers/actions/runs/39238546032). The next gate is to fix the build and validate the complete loop in-game before changing version or release status.
+- Seeded connected expedition layouts of 5–9 rooms with corridors and tier-specific palettes.
+- Persistent per-world run IDs and reserved dungeon regions.
+- Five difficulty tiers, tiered mob pools, elite encounters and a final guardian.
+- Treasure caches, guardian rewards and completion XP.
+- Craftable Delver's Compass, server configuration and expedition commands.
+- Datapack-driven encounter profiles with optional-mod checks and fallback encounters.
 
-## Validation gates
+This is a test build. Player game-testing, dedicated-server validation and multiplayer testing remain outstanding. Existing expedition regions persist; automatic cleanup/reset and multiplayer party ownership are not implemented. Guardian entities use scaled vanilla mobs. Native jigsaw world generation and deep compatibility adapters are future work.
 
-- Pass a Gradle build on the current source.
-- Load on Minecraft 1.21.1 / NeoForge 21.1.x.
-- Verify expedition layout, room bounds, allocation and repeatability across restarts.
-- Test room activation, encounter caps, guardian completion and reward behavior.
-- Test exit and origin restoration, death, reconnect, dedicated server and multiplayer behavior.
-- Review performance and save cleanup/reset safety.
+## 0.3.x — Caverns and dungeon expansion
 
-## Optional integrations
+- Natural jigsaw structures, additional modular rooms and dungeon features.
+- Custom cave biomes and fluid/terrain polish.
+- Puzzles, traps and discoveries.
+- Unique animated bosses and encounter objectives.
 
-Optional integrations remain separate and must not become required dependencies. Planned projects include TNK Unidentified Loot, Apotheosis, Epic Fight, Iron's Spells, Alex's Caves, Cataclysm, Twilight Forest, Aether, Create, Ars Nouveau, FTB Teams / Quests and Puffish Skills. A planned integration is not a claim of current support.
+## 0.4.x — Integrations and multiplayer
 
-## Release checks
+- Optional reward and combat compatibility (including TNK Unidentified Loot, Apotheosis, Epic Fight and Iron's Spells).
+- Additional optional encounter pools for Alex's Caves, Cataclysm, Twilight Forest and Aether.
+- Create and Ars Nouveau puzzle variants.
+- FTB Teams / Quests and Puffish Skills completion hooks.
+- Safe party instances, recyclable regions and automatic reset.
 
-Before a release, require a green Gradle build for the exact commit, dedicated-server startup and dimension resolution, verified entry/exit and expedition behavior across restart/death scenarios, checks for missing optional mods, and reproducible dungeon and loot tests without duplication.
+Optional integrations remain separate, tested additions, not required dependencies.
 
-See [Getting Started](Getting-Started), [Compatibility](Compatibility), and [Chaos Caverns](Chaos-Caverns).
+## Validation and release checks
+
+- Test a complete run in-game: layout, encounters, guardian, rewards, compass travel and origin return.
+- Validate restart, death, reconnect, dedicated-server and multiplayer behavior.
+- Check missing-mod fallback, performance, save cleanup and reset safety.
+- Keep each release build and its tested version clearly identified.
+
+See [Getting Started](Getting-Started), [Compatibility](Compatibility) and [Chaos Caverns](Chaos-Caverns).
