@@ -1,21 +1,23 @@
 # Chaos Caverns
 
-The Chaos Caverns are the current foundation dimension for Duskdelvers, registered as duskdelvers:chaos_caverns. The dimension uses Minecraft's data-driven world-generation definitions and is 128 blocks tall.
+The Chaos Caverns is Duskdelvers' underground exploration dimension, registered as duskdelvers:chaos_caverns. The dimension uses Minecraft's data-driven world-generation definitions and is 128 blocks tall.
 
-## Current environment
+## Environment
 
-- A cave-focused world based on vanilla 1.21.1 noise settings.
-- Dripstone, lush, and deep-dark cave regions.
-- Stone replaces the source noise setting's default material; water is used for its fluid setting.
-- The current biome source uses vanilla cave biomes. Custom Duskdelvers biomes are not implemented.
+- Cave-focused noise based on vanilla 1.21.1 settings.
+- Dripstone, lush and deep-dark cave regions.
+- Stone terrain and water as the fluid setting.
+- Vanilla cave biomes; custom Duskdelvers biomes are not implemented.
+
+## Expeditions in 0.2.0
+
+A run reserves a world region and builds a seeded route of 5–9 rooms with connecting corridors and tier-specific decoration. Five difficulty tiers increase the encounter challenge and room count. Encounters draw from datapack-driven pools, can include elite mobs and end with a guardian. Rooms are built on demand, not through natural jigsaw world generation.
+
+Generated regions persist after leaving. There is no automatic reset or cleanup yet. Use a new disposable world for testing.
 
 ## Arrival and return
 
-Run /duskdelvers enter to travel to the starter outpost. On first use in a world, the mod creates a fixed outpost, a stone-brick passage, and a sample vault. A completion marker prevents the starter fixture from being regenerated each visit.
-
-The outpost and vault are test content, not the planned procedural dungeon system. Current builds do not include random room layouts, encounter pools, bosses, difficulty tiers, or repeatable instance resets.
-
-Run /duskdelvers exit to return. Duskdelvers stores the player's previous dimension, coordinates, and view direction. If that destination cannot be found, return travel falls back to the Overworld spawn.
+Use the Delver's Compass to start or leave an expedition. The older /duskdelvers enter command still opens the fixed starter outpost, stone-brick passage and sample vault. The /duskdelvers exit command returns to saved origin data when available, falling back to the Overworld spawn if the original destination is unavailable.
 
 ## Dimension ID
 
@@ -25,6 +27,6 @@ Keep this registry ID unchanged in saves, datapacks, and future compatibility wo
 
 ## Technical notes
 
-The cave density derives from the vanilla Nether cave density settings with the material and fluid changes noted above. No custom Java noise generator or custom biome source is currently implemented. See the [architecture document](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ARCHITECTURE.md) for implementation details and current limitations.
+The current environment uses Minecraft's data-driven noise settings and vanilla cave biomes. See the [architecture document](https://github.com/Mikaaah/Duskdelvers/blob/main/docs/ARCHITECTURE.md) for implementation details and current limitations.
 
-Related pages: [Commands](Commands), [Getting Started](Getting-Started), and the [Roadmap](Roadmap).
+Related pages: [Commands](Commands), [Getting Started](Getting-Started), [Current Status](Status) and the [Roadmap](Roadmap).
