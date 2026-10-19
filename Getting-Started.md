@@ -1,6 +1,6 @@
 # Getting started
 
-Duskdelvers 0.2.0 is a playable test build, not a finished content release. The latest GitHub Actions build passed; no CurseForge release is available. In-game client, dedicated-server and multiplayer validation has not been confirmed. Expedition regions remain in world saves after leaving, so test only in a new disposable world.
+Duskdelvers 0.2.0 is a playable test build, not a finished content release. The latest [build](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239457223) and [headless server smoke test](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239457137) passed. The smoke test confirms startup only; full expedition gameplay, client behavior and multiplayer are not confirmed. No CurseForge release is available. Expedition regions persist in world saves, so test only in a new disposable world.
 
 ## Requirements
 
@@ -15,7 +15,7 @@ Duskdelvers 0.2.0 is a playable test build, not a finished content release. The 
 3. Extract the artifact and place the mod JAR in the test instance's mods folder.
 4. Use a new disposable world. Generated expedition areas persist in the save.
 
-The repository does not publish a CurseForge release yet. A successful compile checks the build, not gameplay or server behavior.
+A successful compile or server startup check does not verify gameplay or client behavior.
 
 ## Build from source
 
