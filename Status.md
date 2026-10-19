@@ -4,15 +4,15 @@
 **Minecraft:** 1.21.1  
 **Loader:** NeoForge 21.1.262+ (21.1.x)  
 **Mod version:** 0.2.0  
-**Release status:** test build available from successful GitHub Actions artifacts; no CurseForge release  
-**Build status:** latest repository Actions run passed  
-**In-game client/server validation:** not confirmed
+**Release status:** test build artifacts available from GitHub Actions; no CurseForge release  
+**Build status:** current build and headless server smoke test passed  
+**Expedition gameplay and multiplayer validation:** not confirmed
 
 ## Current build
 
 Version 0.2.0 adds connected, seeded 5–9 room expedition layouts; persistent run IDs and reserved dungeon regions; five difficulty tiers; tiered encounters, elites and a final guardian; treasure caches and XP rewards; the craftable Delver's Compass; datapack-driven encounter profiles; commands and server configuration.
 
-The project README describes 0.2.0 as a playable test build, not a finished content release. The [latest Actions run](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239179066) passed, and its artifacts are available from [GitHub Actions](https://github.com/Mikaaah/Duskdelvers/actions/workflows/build.yml). A successful CI build does not confirm client, dedicated-server, or multiplayer behavior. Test only in a new disposable world: generated expedition regions persist after leaving.
+The project README describes 0.2.0 as a playable test build, not a finished content release. The [latest build workflow](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239457223) and [headless server smoke test](https://github.com/Mikaaah/Duskdelvers/actions/runs/39239457137) passed. The smoke test confirms startup only; full expedition gameplay, client behavior and multiplayer have not been verified. Artifacts are available from [GitHub Actions](https://github.com/Mikaaah/Duskdelvers/actions/workflows/build.yml). Generated expedition regions persist after leaving, so test only in a new disposable world.
 
 ## Known limitations
 
@@ -26,7 +26,7 @@ The project README describes 0.2.0 as a playable test build, not a finished cont
 ## Next validation gates
 
 - Test a complete expedition in-game, including room placement, encounters, guardian, rewards, compass exit and return to origin.
-- Validate restart, death, reconnect, dedicated-server and multiplayer behavior.
+- Validate client behavior, restart, death, reconnect and multiplayer behavior.
 - Check encounter profile reloads, missing optional mods, performance, and save cleanup/reset safety.
 - Add optional integrations only as separate, tested soft dependencies.
 
