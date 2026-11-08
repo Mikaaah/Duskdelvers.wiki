@@ -6,13 +6,13 @@ Explore structure-free Chaos Caverns with sixteen cave biomes, natural loot cach
 
 ## Guides
 
-- [Getting started](Getting-Started)
-- [Chaos Caverns](Chaos-Caverns)
-- [Commands](Commands)
-- [Teams and time limits](Teams-and-Time-Limits)
-- [Compatibility](Compatibility)
-- [Current status](Status)
-- [Roadmap](Roadmap)
-- [Troubleshooting](Troubleshooting)
+- [Getting started](https://github.com/Mikaaah/Duskdelvers/wiki/Getting-Started)
+- [Chaos Caverns](https://github.com/Mikaaah/Duskdelvers/wiki/Chaos-Caverns)
+- [Commands](https://github.com/Mikaaah/Duskdelvers/wiki/Commands)
+- [Teams and time limits](https://github.com/Mikaaah/Duskdelvers/wiki/Teams-and-Time-Limits)
+- [Compatibility](https://github.com/Mikaaah/Duskdelvers/wiki/Compatibility)
+- [Current status](https://github.com/Mikaaah/Duskdelvers/wiki/Status)
+- [Roadmap](https://github.com/Mikaaah/Duskdelvers/wiki/Roadmap)
+- [Troubleshooting](https://github.com/Mikaaah/Duskdelvers/wiki/Troubleshooting)
 
 [Repository](https://github.com/Mikaaah/Duskdelvers) · [Report an issue](https://github.com/Mikaaah/Duskdelvers/issues)
